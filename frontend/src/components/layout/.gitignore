@@ -1,0 +1,25 @@
+# Frontend dependencies and build
+frontend/node_modules/
+frontend/dist/
+
+# Backend build files
+backend/target/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database credentials
+backend/src/main/resources/application.properties
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
