@@ -1,44 +1,46 @@
 # Personal Expense Tracker
-A full-stack expense tracking application built using Java, Spring Boot, React, TypeScript, and MySQL.
-## Overview
-Personal Expense Tracker helps users manage and track their daily expenses through an interactive dashboard. It provides REST APIs for managing expense records and stores data in a MySQL database.
+
+A full-stack expense tracking application built using **Java, Spring Boot, React, TypeScript, and MySQL**.
+
 ## Dashboard Preview
 
-![Expense Tracker Dashboard](./dashboard.png)
+![Personal Expense Tracker Dashboard](./dashboard.png)
+
+## Overview
+
+Personal Expense Tracker helps users manage and track their daily expenses through an interactive dashboard. It provides REST APIs for managing expense records and stores data in a MySQL database.
+
+## Features
+
+- Add, view, update, and delete expenses.
+- Interactive expense dashboard.
+- Categorize expenses.
+- Search expenses by title and category.
+- Input validation and error handling.
+- MySQL database integration.
+- React frontend connected to Spring Boot REST APIs.
 
 ## Tech Stack
+
 **Backend**
-- Java 21
+- Java
 - Spring Boot
 - Spring Data JPA
-- Hibernate
-- MySQL
 - Maven
 - REST APIs
+
 **Frontend**
 - React
 - TypeScript
 - Vite
-- HTML
-- CSS
+
+**Database**
+- MySQL
+
 **Tools**
 - VS Code
 - Postman
-- Git & GitHub
-- MySQL Workbench
-
-## Features
-
-- Add new expenses
-- View all expenses
-- Update existing expenses
-- Delete expenses
-- Search expenses by category
-- Search expenses by title
-- Input validation
-- REST API integration
-- MySQL database connectivity
-- Interactive expense dashboard
+- Git and GitHub
 
 ## API Endpoints
 
@@ -51,6 +53,57 @@ Personal Expense Tracker helps users manage and track their daily expenses throu
 | GET | `/api/expenses/search/category?category=Food` | Search by category |
 | GET | `/api/expenses/search/title?title=Lunch` | Search by title |
 
+## Installation and Setup
+
+### Prerequisites
+- Java 21 or later
+- MySQL
+- Node.js and npm
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/anisha-swe/personal-expense-tracker.git
+cd personal-expense-tracker
+```
+
+### 2. Configure MySQL
+
+Create a database named:
+
+```sql
+CREATE DATABASE expense_tracker;
+```
+
+Configure your database URL, username, and password in the backend's local `application.properties` file. Do not upload database credentials to GitHub.
+
+### 3. Run the backend
+
+```bash
+cd backend
+./mvnw spring-boot:run
+```
+
+On Windows:
+
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+Backend runs at `http://localhost:8080`.
+
+### 4. Run the frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the frontend URL shown in your terminal (configured for `http://localhost:3000`).
+
 ## Project Structure
 
 ```text
@@ -61,62 +114,14 @@ personal-expense-tracker/
 ├── frontend/
 │   ├── src/
 │   └── package.json
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
-
-## Setup and Installation
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/anisha-swe/personal-expense-tracker.git
-```
-
-### 2. Backend Setup
-
-- Open the backend folder.
-- Configure your MySQL database connection.
-- Run:
-
-```bash
-cd backend
-./mvnw spring-boot:run
-```
-
-On Windows, use:
-
-```powershell
-.\mvnw.cmd spring-boot:run
-```
-
-Backend runs at `http://localhost:8080`.
-
-### 3. Frontend Setup
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Open the local URL displayed in the terminal.
-
-## Database
-
-Create a MySQL database named:
-
-```sql
-CREATE DATABASE expense_tracker;
-```
-
-Configure database credentials locally in the backend configuration file. Do not commit passwords or secrets to GitHub.
 
 ## Author
 
 **Anisha Kumari**
 
-MCA Student | Java Backend Developer
+GitHub: [@anisha-swe](https://github.com/anisha-swe)
 
-GitHub: [anisha-swe](https://github.com/anisha-swe)
-## Dashboard Preview
 
