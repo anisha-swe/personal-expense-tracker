@@ -118,3 +118,6 @@ Configure database credentials locally in the backend configuration file. Do not
 MCA Student | Java Backend Developer
 
 GitHub: [anisha-swe](https://github.com/anisha-swe)
+## Dashboard Preview
+
+![Personal Expense Tracker Dashboard](dashboard.png)
