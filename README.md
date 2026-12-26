@@ -2,6 +2,10 @@
 A full-stack expense tracking application built using Java, Spring Boot, React, TypeScript, and MySQL.
 ## Overview
 Personal Expense Tracker helps users manage and track their daily expenses through an interactive dashboard. It provides REST APIs for managing expense records and stores data in a MySQL database.
+## Dashboard Preview
+
+![Expense Tracker Dashboard](screenshots/dashboard.png)
+
 ## Tech Stack
 **Backend**
 - Java 21
