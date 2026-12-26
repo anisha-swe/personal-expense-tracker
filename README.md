@@ -120,4 +120,3 @@ MCA Student | Java Backend Developer
 GitHub: [anisha-swe](https://github.com/anisha-swe)
 ## Dashboard Preview
 
-![Personal Expense Tracker Dashboard](dashboard.png)
