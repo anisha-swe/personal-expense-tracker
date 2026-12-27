@@ -11,7 +11,7 @@ backend/target/
 !.env.example
 
 # Database credentials
-backend/src/main/resources/application.properties
+
 
 # IDE files
 .idea/
