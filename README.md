@@ -5,6 +5,9 @@ A full-stack expense tracking application built to manage personal expenses with
 ## Live Demo
 - **Frontend:** https://personal-expense-tracker-virid-six.vercel.app/
 - **Backend API:** https://personal-expense-tracker-1-nyes.onrender.com/api/expenses
+  
+## Live Application
+[Click here to open Personal Expense Tracker](https://personal-expense-tracker-virid-six.vercel.app/)
 - 
 ## Application Preview
 
